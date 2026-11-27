@@ -1,25 +1,13 @@
-# Upstream fixes
+# 15 fixes sent to open-source apps
 
-## Question
+We sent **15 pull requests** to open-source projects spanning **0–115.6k GitHub stars**. The aggregate covers submissions recorded through November 27, 2026.
 
-How many submitted fixes have a recorded merge outcome?
+[Download the submission and merge counts](../../data/upstream-fixes-summary.csv).
 
-## Data
+## How we counted
 
-A frozen snapshot of VibeRaven's upstream submission ledger.
+Each pull request counts once when its upstream ledger status is `sent` or `merged`. We checked merge status and repository stargazer counts against GitHub on the snapshot date. The CSV contains the exact lower and upper bounds of the star range.
 
-## Method
+## Merge status
 
-A submission counts when the ledger records it as sent and has a send timestamp. A merge counts when the ledger records a merge outcome.
-
-## Results
-
-**14 fixes sent, 0 merged**. [Aggregate data](../../data/upstream-fixes-summary.csv).
-
-## Limits
-
-The count reflects recorded outcomes at the snapshot. Maintainer activity after the snapshot may change it.
-
-## What it means for builders and agents
-
-Track submitted changes and merge confirmations separately. A recorded merge is the evidence for upstream acceptance.
+The ledger recorded **0 merges** on November 27, 2026. We update this status when the ledger records a maintainer merge. Maintainers may review or merge a patch after the snapshot. A merge and a release to users are separate events.
