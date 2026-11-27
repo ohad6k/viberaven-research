@@ -1,5 +1,7 @@
 # VibeRaven Research
 
+Part of [VibeRaven](https://github.com/ohad6k/VibeRaven) · [viberaven.dev](https://viberaven.dev) · Run the checks behind these studies on your own app: `npx viberaven check`
+
 Studies of repair history, access policy verification, copied source code, provider incidents, and schema loading. Each study describes its sample, counting rules, and limits. Use the [data dictionary](data/README.md) to work with the accompanying CSVs.
 
 ## Findings
