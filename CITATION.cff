@@ -1,0 +1,10 @@
+cff-version: "1.2.0"
+message: "Please cite the specific study and the repository revision you used."
+title: "VibeRaven Research"
+type: dataset
+authors:
+  - name: "VibeRaven"
+abstract: "An empirical research collection on software repair history, access policy verification, source reuse, provider incidents, and provider-neutral PostgreSQL schema loading."
+license: CC-BY-4.0
+repository-artifact: "https://github.com/ohad6k/viberaven-research"
+url: "https://viberaven.dev/research"

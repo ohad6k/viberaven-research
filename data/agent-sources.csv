@@ -1,0 +1,25 @@
+rank,source,type,maintainer,url,last_update_utc,verbatim_repos_lower_bound,verbatim_nonfork_repos,full_rls_policy_repos,full_webhook_handler_repos
+1,Supabase / User Management family,official example,supabase,https://github.com/supabase/supabase/tree/master/examples/user-management/nextjs-user-management,2026-11-18T15:10:08Z,229,229,135,0
+2,KolbySisk/next-supabase-stripe-starter,community starter,KolbySisk,https://github.com/KolbySisk/next-supabase-stripe-starter,2026-04-15T21:25:57Z,199,159,95,58
+3,vercel/nextjs-subscription-payments,starter,vercel,https://github.com/vercel/nextjs-subscription-payments,2025-01-23T15:21:42Z,134,96,93,20
+4,supabase-community/nextjs-subscription-payments,starter,supabase-community,https://github.com/supabase-community/nextjs-subscription-payments,2025-12-30T19:00:23Z,115,91,79,24
+5,supabase/supabase / examples/auth/nextjs,official quickstart,supabase,https://github.com/supabase/supabase/tree/master/examples/auth/nextjs,2026-09-16T19:31:11Z,105,105,0,0
+6,supabase/supabase / examples/auth/nextjs-full,official example,supabase,https://github.com/supabase/supabase/tree/master/examples/auth/nextjs-full,2026-11-18T15:10:08Z,95,95,0,0
+7,devtodollars/mvp-boilerplate,community starter,devtodollars,https://github.com/devtodollars/mvp-boilerplate,2026-11-18T21:48:59Z,86,66,61,2
+8,Next.js / with-supabase,official example,vercel,https://github.com/vercel/next.js/tree/canary/examples/with-supabase,2026-10-19T10:48:13Z,79,79,0,0
+9,updatedotdev/nextjs-supabase-stripe-update,gallery starter candidate,updatedotdev,https://github.com/updatedotdev/nextjs-supabase-stripe-update,2025-04-23T14:31:23Z,50,50,0,0
+10,CharlieLZ/flux-kontext-template,community starter,CharlieLZ,https://github.com/CharlieLZ/flux-kontext-template,2026-10-03T01:52:06Z,46,6,0,40
+11,supabase-community/nuxt3-quickstarter,Supabase Community starter,supabase-community,https://github.com/supabase-community/nuxt3-quickstarter,2022-10-22T02:55:27Z,45,45,43,0
+12,supabase-community/supabase-flutter-quickstart,Supabase Community starter,supabase-community,https://github.com/supabase-community/supabase-flutter-quickstart,2022-10-21T08:13:30Z,45,45,43,0
+13,nolly-studio/cult-directory-template,community starter,nolly-studio,https://github.com/nolly-studio/cult-directory-template,2024-06-12T14:56:53Z,45,7,42,0
+14,Supabase Docker / dev seed,official example,supabase,https://github.com/supabase/supabase/blob/master/docker/dev/data.sql,2021-11-23T16:31:07Z,43,43,43,0
+15,ShenSeanChen/launch-mvp-stripe-nextjs-supabase,community starter,ShenSeanChen,https://github.com/ShenSeanChen/launch-mvp-stripe-nextjs-supabase,2026-07-20T18:47:35Z,42,2,40,20
+16,supabase-community/vercel-ai-chatbot,starter,supabase-community,https://github.com/supabase-community/vercel-ai-chatbot,2023-07-28T10:02:58Z,42,2,40,0
+17,supabase/supabase / examples/todo-list,official example,supabase,https://github.com/supabase/supabase/tree/master/examples/todo-list,2026-11-18T15:10:08Z,41,41,40,0
+19,dzlau/stripe-supabase-saas-template,gallery starter candidate,dzlau,https://github.com/dzlau/stripe-supabase-saas-template,2025-12-15T20:35:50Z,41,1,0,0
+20,supabase-community/nextjs-openai-doc-search,starter,supabase-community,https://github.com/supabase-community/nextjs-openai-doc-search,2026-05-12T19:58:11Z,35,0,0,0
+21,Bolt.diy / prompt,public builder prompt,stackblitz-labs,https://github.com/stackblitz-labs/bolt.diy/blob/main/app/lib/common/prompts/new-prompt.ts,2026-10-10T18:02:40Z,24,1,24,0
+22,astriaai/headshots-starter,community starter,astriaai,https://github.com/astriaai/headshots-starter,2025-06-19T15:09:06Z,23,0,23,20
+23,stripe/stripe-node / examples/webhook-signing,SDK example,stripe,https://github.com/stripe/stripe-node/tree/master/examples/webhook-signing,2026-09-09T18:40:49Z,22,2,0,20
+24,Supabase Studio / policy templates,dashboard template,supabase,https://github.com/supabase/supabase/blob/master/apps/studio/components/interfaces/Database/Policies/Policies.constants.ts,2026-07-01T15:34:14Z,21,21,0,0
+25,boxyhq/saas-starter-kit,community starter,boxyhq,https://github.com/boxyhq/saas-starter-kit,2026-05-08T22:28:06Z,21,0,0,20

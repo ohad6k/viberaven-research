@@ -1,0 +1,7 @@
+measure,all_20,lovable_10,not_lovable_10
+sampled_repos,20,10,10
+write_to_server_controlled_column_succeeded_server_writer_in_code,4,2,2
+write_succeeded_authorization_column_with_no_writer_in_repo,2,0,2
+blocked,0,0,0
+column_is_user_supplied_data,14,8,6
+load_failed,0,0,0

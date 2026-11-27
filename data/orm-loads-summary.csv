@@ -1,0 +1,4 @@
+group,repos,full_loads,partial_or_failed,tables,foreign_keys,identity_mappings,median_load_seconds
+all,40,39,1,592,601,17,1.821
+prisma,17,17,0,418,523,8,1.437
+drizzle,23,22,1,174,78,9,2.013

@@ -1,0 +1,7 @@
+library,repos_with_mapping,repos_with_library
+Auth.js,16,19
+Clerk,13,20
+Better Auth,34,52
+Lucia,0,2
+Supabase Auth,12,15
+Custom JWT,32,56

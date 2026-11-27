@@ -1,0 +1,11 @@
+measure,repositories,denominator,percent
+fully_loaded,749,1577,47.5
+owner_update_shape_with_column_flagged_by_name,168,749,22.4
+shared_table_update_without_row_level_security,128,749,17.1
+shared_table_delete_without_row_level_security,128,749,17.1
+shared_table_insert_without_row_level_security,127,749,17
+shared_table_with_unconditional_insert_policy,70,749,9.3
+owner_insert_with_unreadable_reference,61,749,8.1
+owner_delete_with_cross_owner_cascade,56,749,7.5
+shared_table_with_unconditional_update_policy,29,749,3.9
+private_table_with_unconditional_read_policy,26,749,3.5

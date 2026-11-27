@@ -1,0 +1,19 @@
+cause_id,cause,pairs
+callback_contract,"Callback to session handoff (PKCE, OTP, reset)",22
+build,"Build, dependencies and deploy output routing",17
+unresolved,Cause could not be determined,12
+return_path,In-app return destination,9
+session_race,Session race on refresh or startup,8
+different,No recurrence of the same fault identified,7
+session_state,Session persistence and state,6
+env_value,Malformed or wrong-project environment value,6
+cookie_transport,Cookies lost on response or redirect,5
+env_missing,Environment variable missing in an environment or step,5
+deploy_workflow,Deploy workflow wiring and conditions,4
+account_state,"Account, profile or access-policy state",4
+preview_redirect,"Redirect URL across preview, production, local",4
+cookie_scope,Cookie domain or SameSite,3
+middleware,Middleware matcher and guard,2
+other,Other (separate SDK implementation),1
+provider_config,OAuth provider configuration vs code,1
+provider_policy,Email verification policy at the provider,1

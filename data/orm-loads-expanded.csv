@@ -1,0 +1,4 @@
+group,repos,full_loads,partial_loads,failed_loads,median_load_seconds
+all,200,169,6,25,1.197
+under_1000_stars,140,121,2,17,
+at_least_1000_stars,60,48,4,8,
